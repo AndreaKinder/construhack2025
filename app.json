@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "construhack2025",
+    "name": "EcoHabita",
     "slug": "construhack2025",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -9,9 +9,11 @@
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.ecohabita.app"
     },
     "android": {
+      "package": "com.ecohabita.app",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
@@ -43,6 +45,12 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "53bbd44c-d173-465f-8eb5-91a6956a3466"
+      }
     }
   }
 }
